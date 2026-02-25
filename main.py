@@ -8,6 +8,7 @@ def hello():
 def word_count(path, top=10):
     from collections import Counter
 
+
     with open(path, 'r', encoding='utf-8') as f:
         text = f.read().lower()
     words = [w.strip(".,!?;:\"'()[]") for w in text.split() if w.strip()]
