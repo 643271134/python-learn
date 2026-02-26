@@ -1,0 +1,11 @@
+
+name = input ("请输入你的名字")
+print("hello",name)
+a = input("输入第一个数字")
+b = input("输入第二个数字")
+a = int(a)
+b = int(b)
+print("相加的结果是",a+b)
+print("相减的结果是",a-b)
+print("相乘的结果是",a*b)
+print("相除的结果是",a/b)
