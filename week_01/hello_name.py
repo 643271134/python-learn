@@ -19,10 +19,23 @@
 # elif money < 1000:
 #     print("吃麻辣烫")
 
-a = 1
-b = 0
-while a <= 2:
-    # print(a)
-    a = 1 + a
-    b = b - a
-print(b)
+# a = 1
+# b = 0
+# while a <= 2:
+#     # print(a)
+#     a = 1 + a
+#     b = b - a
+# print(b)
+# # for a in range(1, 58,3):
+#     print(a)
+
+lst = ["王伟","王洼","王嘟嘟","王问问","李阿迪"]#
+
+temp = []
+for item in lst:
+    if item.startswith("王"):
+        temp.append(item)
+
+for item in temp:
+    lst.remove(item)
+print(lst)
